@@ -1,0 +1,7 @@
+<<<<<<< HEAD
+Primera Línea
+Segunda Línea
+=======
+Segunda Línea
+Tercera Línea
+>>>>>>> RamaDos
